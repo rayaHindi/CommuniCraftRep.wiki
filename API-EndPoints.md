@@ -52,6 +52,29 @@ community engagement, and inspiring others
 
 •	Users would be able to share their finished projects within the platform.
 
+***
+
+## Additional Features
+### Invitation Management APIs
+These APIs allow users to send, receive, and respond to project collaboration invitations.
+
+`sendInvitation:`
+
+> Purpose: Sends project collaboration invitations to users based on their skillset.
+
+`getInvitations:`
+
+> Purpose: Retrieves all invitations for the authenticated user,when using this the isRead column will be 0 to indicate that the user have read his invitations.
+
+`acceptInvitation:`
+
+> Purpose: Allows users to accept a project collaboration invitation.This will also add the user to the project.
+
+`declineInvitation:`
+
+> Purpose: Allows users to decline a project collaboration invitation.
+
+***
 
 ## External APIs
 
@@ -85,6 +108,8 @@ Additionally, it checks if the weather conditions are suitable for working outsi
 
 The OpenWeatherMap API requires an API key `OPENWEATHERMAP_API_KEY` for authentication.
 
+***
+
 ### Etsy API
 * **Purpose:** 
 
@@ -109,4 +134,8 @@ Unfortunately, approval for the API key was not received, so the API functionali
 > Express.js for handling HTTP requests.
 
 > Axios for making HTTP requests to external APIs.
+
+***
+
  
+# Future Work and Enhancements
