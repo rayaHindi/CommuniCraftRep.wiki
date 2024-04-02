@@ -20,6 +20,8 @@ focus on creating a robust backend to handle data collection, and reporting.
 
 -	**Axios:** making and managing HTTP requests
 
+* **Email Service-Nodemailer:** A module for NodeJS applications to allow easy email sending.  It's configured to use a Gmail account for SMTP transactions.
+
 -	**JWT for Authentication:** Secures API endpoints and ensures that only authorized users can access certain functionalities.
 
 -	**MySQL:** Database Handles data storage, chosen for its reliability and support for complex queries. Used for CRUD operations.
