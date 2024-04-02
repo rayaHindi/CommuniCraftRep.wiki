@@ -14,8 +14,8 @@ You can find the database in our GitHub repository `communicraft.sql`
 > > **Columns:** `projectID`, `projectName`, `groupSize`, `material`, `category`, `status`, `description`
 
 ***
-> user_project: Associates users with projects they are involved in.
-> > Columns: `dummy_userProject`, `projectID`, `userID`
+> **user_project:** Associates users with projects they are involved in.
+> > **Columns:** `dummy_userProject`, `projectID`, `userID`
 
 ***
 
