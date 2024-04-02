@@ -7,7 +7,7 @@ This project is developed as part of the Advanced Software Engineering course un
 
 # Quick Start
 
-1. Clone the repository: 
+1. Clone the repository: `git clone https://github.com/rayaHindi/CommuniCraftRep.git`
 2. Install dependencies: `npm install`
 3. Configure environment variables.
 4. Start Making Requests!
