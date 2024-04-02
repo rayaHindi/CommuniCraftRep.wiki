@@ -32,4 +32,18 @@ The adoption of a layered architecture in our project offers several advantages:
 * **Maintainability:** With clearly defined layers and responsibilities, the architecture enhances code maintainability. Developers can easily understand and modify specific components without affecting other parts of the application.
 
 
+# Project Folders
 
+## Controllers and Routes
+
+* We used (Model-View-Controller) pattern, with controllers responsible for handling incoming HTTP requests.
+
+* Routes define the endpoints and HTTP methods exposed by the application, mapping requests to corresponding controller actions.
+
+* Controllers encapsulate the business logic, interact with the database, and generate HTTP responses.
+
+* Organizing the backend logic into controllers and routes follows best practices for maintaining clean and modular code.
+
+* Separating concerns between routing and business logic enhances code readability, maintainability, and scalability.
+
+* This architecture facilitates easy addition of new endpoints and modification of existing ones, promoting agility and extensibility.
