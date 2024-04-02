@@ -18,7 +18,7 @@ focus on creating a robust backend to handle data collection, and reporting.
 
 -	**Body-Parser:** Parses incoming request bodies in middleware before handlers, supporting URL-encoded and JSON payloads.
 
--	**Axios:** making and managing HTTP requests
+-	**Axios:** making and managing HTTP requests.
 
 * **Email Service-Nodemailer:** A module for NodeJS applications to allow easy email sending.  It's configured to use a Gmail account for SMTP transactions.
 
