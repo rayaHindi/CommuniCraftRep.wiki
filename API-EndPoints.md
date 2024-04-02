@@ -75,6 +75,24 @@ These APIs allow users to send, receive, and respond to project collaboration in
 > Purpose: Allows users to decline a project collaboration invitation.
 
 ***
+### Project Favorite List:
+
+we provided the users with the ability to add a project they like or they wish to have it near by to a favorite list, each user have a list which they can add to or remove from.
+
+`addToFav:`
+
+> Purpose: user can add any project to his favorite list.
+
+`getFavProjects:`
+
+> Purpose: user can access the list and see all the project he added to his favorite list.
+
+`removeFromFav:`
+
+> Purpose: users can remove a project from the list after they added it.
+
+***
+
 
 ## External APIs
 
