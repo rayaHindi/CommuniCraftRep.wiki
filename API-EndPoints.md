@@ -19,3 +19,5 @@ resourcefulness and reducing individual costs.
 * **Showcase and Sharing:** The platform facilitates sharing finished projects, fostering
 community engagement, and inspiring others
 
+### What did we do to achieve those features?
+* **Project Library:** 
