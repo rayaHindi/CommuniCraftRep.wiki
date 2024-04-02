@@ -13,7 +13,7 @@ A platform that connects people with the joy of hands-on
 creation and foster meaningful connections through collaborative craft projects. This project will 
 focus on creating a robust backend to handle data collection, and reporting. 
 
-# Technologies Used:
+# Technologies Used
 -	**NodeJS and ExpressJS :** Backend development platform.Also Used for creating the server and RESTful API. Chosen for their efficiency in handling asynchronous operations and extensive support for middleware.
 
 -	**Body-Parser:** Parses incoming request bodies in middleware before handlers, supporting URL-encoded and JSON payloads.
