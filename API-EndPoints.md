@@ -51,4 +51,62 @@ community engagement, and inspiring others
 5.	**Showcase and Sharing:**
 
 •	Users would be able to share their finished projects within the platform.
+
+
+## External APIs
+
+### OpenWeatherMap API
+* **Purpose:** 
+
+Enhances the project planning process by providing real-time weather information
+users can make informed decisions about scheduling and undertaking their craft projects, avoiding potential disruptions caused by adverse weather conditions
+
+* **Endpoint:** `/weather/:cityName`
+
+* **Usage:**
+
+Send a GET request to `/weather/:cityName` with the city name as a parameter.
+
+The API internally calls the OpenWeatherMap API to fetch weather data based on the city name.
+
+* **Integration:**
+
+The API uses the Geocoding API first to get the latitude and longitude of the city, then calls the Weather API using these coordinates.
+It extracts relevant weather information such as temperature, weather description, and wind speed.
+Additionally, it checks if the weather conditions are suitable for working outside.
+
+* **Dependencies:**
+
+ > Express.js for handling HTTP requests.
+
+ > Axios for making HTTP requests to external APIs.
+
+* **API Key:**
+
+The OpenWeatherMap API requires an API key `OPENWEATHERMAP_API_KEY` for authentication.
+
+### Etsy API
+* **Purpose:** 
+
+This API is used to search for craft supplies on the Etsy platform.
+
+* **Endpoint:** `/search`
+
+* **Usage:**
+
+Send a GET request to `/search` with a query parameter q containing the search query.
+
+The API internally calls the Etsy API to search for active listings matching the query.
+
+* **Integration:**
+
+The API requires an API key `API_KEY` to access the Etsy API.
+
+Unfortunately, approval for the API key was not received, so the API functionality might not be operational.
+
+* **Dependencies:**
+
+> Express.js for handling HTTP requests.
+
+> Axios for making HTTP requests to external APIs.
  
