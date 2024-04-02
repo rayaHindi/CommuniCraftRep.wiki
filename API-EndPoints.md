@@ -152,8 +152,3 @@ Unfortunately, approval for the API key was not received, so the API functionali
 > Express.js for handling HTTP requests.
 
 > Axios for making HTTP requests to external APIs.
-
-***
-
- 
-# Future Work and Enhancements
