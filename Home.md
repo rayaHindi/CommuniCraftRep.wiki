@@ -1,4 +1,5 @@
-# Welcome to the documentation for CommuniCraft 
+# CommuniCraft ‐Building Bridges Through Collaborative Craftsmanship
+Welcome to the documentation for CommuniCraft 
 ### Building Bridges Through Collaborative Craftsmanship! 
 This documentation will guide you through the development of the backend API for CommuniCraft, focusing on building a reliable system for reporting and data management. 
 This platform is built using NodeJS ,and tested using API's.
