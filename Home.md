@@ -13,6 +13,22 @@ A platform that connects people with the joy of hands-on
 creation and foster meaningful connections through collaborative craft projects. This project will 
 focus on creating a robust backend to handle data collection, and reporting. 
 
+# Technologies Used:
+-	**NodeJS and ExpressJS :** Backend development platform.Also Used for creating the server and RESTful API. Chosen for their efficiency in handling asynchronous operations and extensive support for middleware.
+
+-	**Body-Parser:** Parses incoming request bodies in middleware before handlers, supporting URL-encoded and JSON payloads.
+
+-	**Axios:** making and managing HTTP requests
+
+-	**JWT for Authentication:** Secures API endpoints and ensures that only authorized users can access certain functionalities.
+
+-	**MySQL:** Database Handles data storage, chosen for its reliability and support for complex queries. Used for CRUD operations.
+
+-	**Postman:** API building, testing and documentation tool.
+
+-	**Git:** Version control system.
+
+
 # Quick Start
 
 1. Clone the repository: `git clone https://github.com/rayaHindi/CommuniCraftRep.git`
