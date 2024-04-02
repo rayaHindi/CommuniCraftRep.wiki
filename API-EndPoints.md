@@ -92,7 +92,72 @@ we provided the users with the ability to add a project they like or they wish t
 > Purpose: users can remove a project from the list after they added it.
 
 ***
+### Emails service : 
 
+Used for sending email notifications to users when a project status changes to 'finished'.
+
+Implementation:
+We implemented a sendEmail function that uses nodemailer to send emails. This function is then used within the projectSharing function to notify all users about finished projects.
+the admin shares 
+
+`shareProject:`
+
+> Purpose: Notifies all users about newly finished projects.
+
+***
+
+### Commenting and rating projects:
+
+CommuniCraft enables users to interact and provide community feedback through its comments and ratings system. This feature allows people to leave their thoughts on craft projects and rate them based on their experience.
+
+**Commenting**:
+
+`addComment:`
+
+> Purpose: Allows users to add comments to a project.
+
+`deleteComment:`
+
+> purpose: allows user to be able to only delete their own comments 
+
+Authenticated users can post comments on project pages. Each comment is associated with the user’s account and the specific project. We ensure that only logged-in users can comment to maintain the integrity of feedback and to prevent spam.
+
+**Rating:**
+
+`addRating:`
+
+> Purpose: Enables users to rate a project.(users can rate each project only once.)
+
+***
+### Ordering and Sorting Materials/Tools 
+
+CommuniCraft API provides flexible endpoints for retrieving lists of tools and materials, which can be sorted and ordered according to different criteria. This functionality is crucial for users to easily navigate and find the resources they need.
+
+`Orderby=unit_price`
+
+> Purpose: Retrieves a list of tools/materials sorted by unit price.
+
+`orderBy=unit_price&sortOrder=`
+
+> Purpose: Retrieves a list of tools/materials sorted by unit price in either ascending or descending order as specified(ASC or DESC).
+
+`orderBy=name`
+
+> Purpose: Retrieves a list of tools/materials sorted by name.
+
+`orderBy=name&sortOrder=`
+
+> Purpose: : Retrieves a list of tools/materials sorted by name in either ascending or descending alphabetical order as specified(ASC or DESC).
+
+`orderBy=quantity_available`
+
+> Purpose: Retrieves a list of tools/materials sorted by quantity available.
+
+`orderBy=quantity_available&sortOrder=`
+
+> Purpose: Retrieves a list of tools/materials sorted by quantity available in either ascending or descending order as specified(ASC or DESC).
+
+***
 
 ## External APIs
 
